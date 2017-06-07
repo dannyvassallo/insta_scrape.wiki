@@ -5,8 +5,7 @@
 First:
 
 ```shell
-mkdir instascrape_csv && touch Gemfile && touch insta.rb
-cd instascrape_csv
+mkdir instascrape_csv && cd instascrape_csv && touch Gemfile && touch insta.rb
 ```
 
 In `Gemfile`:
