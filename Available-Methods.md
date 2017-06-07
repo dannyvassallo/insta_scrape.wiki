@@ -42,7 +42,7 @@ InstaScrape.long_scrape_hashtag('test', 1, include_meta_data: false)
 #=> > approx 1k instagram posts
 ```
 
-### Regular Methods
+#### Regular Methods
 ```ruby
 #scrape a hashtag for as many results as possible
 InstaScrape.hashtag("test")
