@@ -23,7 +23,7 @@ InstaScrape.long_scrape_hashtag("foofighters", 30, include_meta_data: true)
 
 If you run the methods regularly, you won't get additional meta information.
 
-#### Long Scrape Methods
+#### Long Scrape Methods / Examples
 ```ruby
 #These can take a while but produce the best results
 #I would recommend running a background job to pull these scrapes
@@ -33,12 +33,12 @@ If you run the methods regularly, you won't get additional meta information.
 #you can pull an entire user profile and all of their posts
 #30 seconds is enough for a casual user (maybe less)
 InstaScrape.long_scrape_user_info_and_posts('foofighters', 30)
-#this does the same without pulling user info
-InstaScrape.long_scrape_user_posts('foofighters', 30)
+#this does the same without pulling user info BUT includes extra meta
+InstaScrape.long_scrape_user_posts('foofighters', 1, include_meta_data: true)
 
-#pull all posts from a hashtag
+#pull all posts from a hashtag with no extra meta
 #infinite scroll will run as long as the time passed in
-InstaScrape.long_scrape_hashtag('test', 30)
+InstaScrape.long_scrape_hashtag('test', 1, include_meta_data: false)
 #=> > approx 1k instagram posts
 ```
 
@@ -51,7 +51,7 @@ InstaScrape.user_info("foofighters")
 #scrape all user info and posts
 InstaScrape.user_info_and_posts("foofighters")
 #scrape just a users posts (as many as possible)
-InstaScrape.user_posts("foofighters")
+InstaScrape.user_posts('foofighters', include_meta_data: true)
 #scrape a users follower count
 InstaScrape.user_follower_count("foofighters")
 #scrape a users following count
